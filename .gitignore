@@ -1,0 +1,4 @@
+__pycache__/
+models/out/
+models/print/slice/
+result.json
